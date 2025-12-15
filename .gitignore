@@ -1,0 +1,39 @@
+# ======================
+# PYTHON / DJANGO
+# ======================
+__pycache__/
+*.py[cod]
+*.sqlite3
+*.log
+
+# Virtual environment
+venv/
+.env
+.env.*
+
+# Django static/media
+staticfiles/
+media/
+
+# ======================
+# VISUAL STUDIO / .NET
+# ======================
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.pdb
+
+# ======================
+# IDEs
+# ======================
+.vscode/
+.idea/
+
+# ======================
+# OS
+# ======================
+.DS_Store
+Thumbs.db
